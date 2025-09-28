@@ -18,6 +18,7 @@ A Retrieval-Augmented Generation (RAG) chatbot that answers questions from docum
 
 
 git clone https://github.com/SwathiiBhat/RAG_CHATBOT.git
+
 cd rag-chatbot
 
 
@@ -32,16 +33,13 @@ pip install -r requirements.txt
 # Example: create a .env file
 API_URL="http://localhost:5000"
 
-
----
-
 ## Usage
 
 ### Run Locally
 
 
 python frontend.py
-```
+
 
 * Open the app in your browser (usually `http://localhost:8501` if using Streamlit).
 * Ask questions to the chatbot and see answers with source documents.

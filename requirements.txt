@@ -1,0 +1,15 @@
+fastapi[all]
+uvicorn
+streamlit
+pdfplumber
+nltk
+sentence-transformers
+faiss-cpu
+numpy
+scikit-learn
+requests
+python-multipart
+rank_bm25
+cachetools
+sqlitedict
+gunicorn
